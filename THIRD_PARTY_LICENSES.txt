@@ -1,0 +1,41 @@
+SentenceGPT - codice di terze parti
+
+Il file src/model.py contiene codice derivato da due progetti di Andrej Karpathy,
+entrambi distribuiti con licenza MIT:
+
+1. ng-video-lecture - https://github.com/karpathy/ng-video-lecture
+   Classi della head, dell'attenzione a piu' head, della rete feed-forward e del blocco,
+   struttura del modello e inizializzazione dei pesi.
+   Il repository dichiara la licenza MIT nel README, senza riportarne il testo
+   ne' una riga di copyright.
+
+2. nanoGPT - https://github.com/karpathy/nanoGPT
+   Generazione con temperatura e top-k.
+   Il testo seguente e' quello del file LICENSE di questo repository.
+
+Il codice e' stato modificato. Le modifiche e il resto di SentenceGPT sono distribuiti
+con licenza GNU GPL, versione 3 o successiva (vedi LICENSE).
+
+----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2022 Andrej Karpathy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
